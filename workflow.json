@@ -3,7 +3,7 @@
   "meta": {
     "instanceId": "1a54c41d9050a8f1fa6f74ca858828ad9fb97b9fafa3e9760e576171c531a787"
   },
-  "name": "My workflow 23",
+  "name": "Automate full-cycle invoicing from Airtable to QuickBooks and Stripe",
   "tags": [],
   "nodes": [
     {
